@@ -95,3 +95,6 @@ date,time,drink_type,location,mood,energy,taste_rating
 29-11-2026,15:21,tea,home,neutral,4,5
 29-11-2026,17:38,coffee,home,neutral,3,5
 29-11-2026,18:07,coffee,home,neutral,3,5
+30-11-2026,06:54,coffee,home,neutral,2,5
+30-11-2026,10:09,coffee,work,neutral,4,4
+30-11-2026,12:48,club,cafe,neutral,4,5
