@@ -98,3 +98,6 @@ date,time,drink_type,location,mood,energy,taste_rating
 30-11-2026,06:54,coffee,home,neutral,2,5
 30-11-2026,10:09,coffee,work,neutral,4,4
 30-11-2026,12:48,club,cafe,neutral,4,5
+01-11-2026,09:17,coffee,home,neutral,4,5
+01-11-2026,11:19,coffee,university,neutral,4,3
+01-11-2026,15:38,diet coke,university,neutral,4,5
